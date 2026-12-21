@@ -6,7 +6,7 @@
 
 [![GitHub Stars](https://img.shields.io/github/stars/giftedunicorn/ai-news-bot?style=flat-square&logo=github&color=yellow)](https://github.com/giftedunicorn/ai-news-bot/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/giftedunicorn/ai-news-bot?style=flat-square&logo=github&color=blue)](https://github.com/giftedunicorn/ai-news-bot/network/members)
-[![License](https://img.shields.io/badge/license-GPL--3.0-blue.svg?style=flat-square)](LICENSE)
+[![License](https://img.shields.io/badge/license-MITNC--1.0-red.svg?style=flat-square)](LICENSE)
 
 [![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/AtfQPh8T2T)
 [![Email](https://img.shields.io/badge/Email-Gmail_SMTP-00D4AA?style=flat-square)](https://gmail.com/)
@@ -920,7 +920,7 @@ python main.py
 
 ## License
 
-GPL-3.0 License - See LICENSE file for details
+MITNC-1.0 License - See LICENSE file for details
 
 ## Support
 
